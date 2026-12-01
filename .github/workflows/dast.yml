@@ -1,5 +1,5 @@
 name: DAST - OWASP ZAP
-run-name: DAST - AB | ${{ github.event_name }} | ${{ github.ref_name }}
+run-name: DAST - CFF | ${{ github.event_name }} | ${{ github.ref_name }}
 
 on:
   push:
@@ -12,7 +12,7 @@ permissions:
   contents: read
 
 env:
-  STUDENT_INITIALS: AB
+  STUDENT_INITIALS: CFF
 
 jobs:
   scan:
